@@ -28,7 +28,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 
 ## C.1 : OKRs: key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer.
 
-C.2: 
+C.2 Metrics: 
 * OKR 1: 
 
 * OKR 2: Success will be measured by evaluating the health predictions’ accuracy compared to user-reported outcomes and healthcare providers’ feedback.
@@ -39,7 +39,7 @@ C.2:
 
 Metrics: how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs. It is important to have metrics for each OKR as this helps to functionalize and define what you mean by your OKR and can also help you develop your ideas for C.3 and C.4 below. Your metrics must be explicit. For example, you can NOT say just "customer acceptance". What does this mean? How will you measure this? A better metric would be "customer acceptance measured as the average score from a customer satisfaction survey (range 0% to 100%).
 
-## C.3: 
+## C.3 Ethical Inpact(s)/Issue(s): 
 * OKR 1: 
 
 * OKR 2: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
@@ -51,7 +51,7 @@ Metrics: how to measure success metrics/measurables on EACH of your OKRs for you
 Ethical Impact(s)/Issue(s). For each OKR discuss the ethical impact/issues that can arise related to this outcome for your entrepreneur startup. Example: you are developing technology to monitor at-home stroke patients and you are using cameras and machine learning to monitor the patient's facial changes. EX1: One potential OKR would be to achieve 99% accuracy with the machine learning model. What are the ethical impacts -one would be that the data collected was too narrow or simple to achieve higher accuracy. For instance, the data may be biased and only taken from young subjects. This is unethical as it could mean in use that older subjects will not have the same accuracy as what is reported. EX2:Another OKR could be to have 80% user acceptance based on the average score of a user survey given to 100 customers. This could be interpreted as having the potential ethical issue of not collecting enough customer data or again some kind of bias in the selected customers (say customers with technical backgrounds that are comfortable with using technical systems) which could lead to skewed metric data
  
 
-C.4: 
+## C.4 Ethical Safeguards: 
 * OKR 1: 
 
 * OKR 2: Bias Mitigation: MyDay will implement a policy to ensure the dataset used to train the AI is diverse and represents various age groups, genders, and ethnicities. The goal is to include a minimum of 1,000 samples from each demographic
