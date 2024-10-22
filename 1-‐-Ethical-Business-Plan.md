@@ -36,7 +36,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 * OKR 4: Success will be measured through a feedback survey across several demographics regarding usage and satisfaction.
 
 ## C.3 Ethical Inpact(s)/Issue(s): 
-* OKR 1: Data breach risks: There are concerns with personal information being potentially released in the event of a breach of data. This could have dire consequences for customers and doctors alike. Users are trusting our platform to keep them safe and secure with their data
+* OKR 1: Data breach risks: There are concerns with personal information being potentially released in the event of a breach of data. This could have dire consequences for customers and doctors alike. Users are trusting the MyDay platform to keep them safe and secure with their data
 
 * OKR 2: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
 
