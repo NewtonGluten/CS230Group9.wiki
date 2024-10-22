@@ -1,7 +1,7 @@
-## A - Company Name: MyDay
-
-## B -Long-Term Vision Statement:
- Goals: 
+# A - Company Name
+MyDay Inc.
+# B -Long-Term Vision Statement:
+## Goals: 
 Our goal at MyDay is to create a world where people have direct and immediate access to their health through technology, eliminating the need for a doctor to do checkups and instead the doctor clear and powerful data that would be standardized across the healthcare landscape
 
 ## Idea Origination:
