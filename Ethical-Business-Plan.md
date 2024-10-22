@@ -16,7 +16,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 2. What steps can MyDay take to protect users’ health data while still offering personalized insights?
 
 
-### C - Strategy and Ethical Impacts AND Ethical Safegaurds
+# C - Strategy and Ethical Impacts AND Ethical Safegaurds
 
 ## C.1 : OKRs
 * OKR 1:
