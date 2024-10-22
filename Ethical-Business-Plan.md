@@ -17,11 +17,11 @@ Key Questions:
 
 
 C - Strategy and Ethical Impacts AND Ethical Safegaurds
-* OKR 1: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels.
+* OKR 1:
 
-* OKR 2:
+* OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
 
-* OKR 3: 
+* OKR 3: Achieve a 75% user retention rate within the first 12 months
 
 * OKR 4: Achieve 95% satisfaction rate in accessibility features for disabled patients within 18 months after launch.
 
@@ -29,14 +29,22 @@ C - Strategy and Ethical Impacts AND Ethical Safegaurds
 C.1 : OKRs: key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer.
 
 C.2: 
-OKR 1: Success will be measured by evaluating the health predictions’ accuracy compared to user-reported outcomes and healthcare providers’ feedback.
+* OKR 1: 
 
-OKR 4: Success will be measured through a feedback survey across several demographics regarding usage and satisfaction.
+* OKR 2: Success will be measured by evaluating the health predictions’ accuracy compared to user-reported outcomes and healthcare providers’ feedback.
+
+* OKR 3: The success will be measured by tracking the number of users who continue to actively use the app after the first year. The percentage will be calculated based on the total number of users at the start versus those who remain active 12 months later. Surveys and user activity metrics will be analyzed to understand why users stay or leave.
+
+* OKR 4: Success will be measured through a feedback survey across several demographics regarding usage and satisfaction.
 
 Metrics: how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs. It is important to have metrics for each OKR as this helps to functionalize and define what you mean by your OKR and can also help you develop your ideas for C.3 and C.4 below. Your metrics must be explicit. For example, you can NOT say just "customer acceptance". What does this mean? How will you measure this? A better metric would be "customer acceptance measured as the average score from a customer satisfaction survey (range 0% to 100%).
 
 C.3: 
-* OKR 1: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
+* OKR 1: 
+
+* OKR 2: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
+
+* OKR 3: Over-reliance on AI and Data Privacy: A high retention rate may indicate users are overly dependent on AI for health decisions, potentially neglecting professional medical advice. This increases the risk of AI misinterpretation in critical situations. Additionally, prolonged data collection raises the risk of privacy breaches, which could expose sensitive health information and cause significant harm.
 
 * OKR 4: Exclusion of Patients with Disabilities: If MyDay were to have a poor implementation or lack of accessibility features, some demographics or individuals may experience discrimination/exclusion due to unequal access/experience.
 
@@ -44,7 +52,11 @@ Ethical Impact(s)/Issue(s). For each OKR discuss the ethical impact/issues that 
  
 
 C.4: 
-* OKR 1: Bias Mitigation: MyDay will implement a policy to ensure the dataset used to train the AI is diverse and represents various age groups, genders, and ethnicities. The goal is to include a minimum of 1,000 samples from each demographic
+* OKR 1: 
+
+* OKR 2: Bias Mitigation: MyDay will implement a policy to ensure the dataset used to train the AI is diverse and represents various age groups, genders, and ethnicities. The goal is to include a minimum of 1,000 samples from each demographic
+
+* OKR 3: Safeguards for AI Reliance and Data Privacy: MyDay will prompt users to consult healthcare professionals for serious health concerns, emphasizing that AI is a supplementary tool. To protect user data, MyDay will implement encryption, secure cloud storage, and regular audits to ensure GDPR and HIPAA compliance, while allowing users full control over their data.
 
 * OKR 4: Accessibility Audits: To prevent the exclusion of patients with disabilities and ensure inclusiveness/equal access to MyDay, accessibility audits will be conducted every 4 to 6 months via automated and human testing. The goal is to reach a minimum score of 90 or 90% and follows the standards by WCAG.
 
