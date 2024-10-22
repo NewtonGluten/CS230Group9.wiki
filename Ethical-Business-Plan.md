@@ -1,22 +1,22 @@
-## A - Company Name: MyDay****
+## A - Company Name: MyDay
 
-B -Long-Term Vision Statement:
+## B -Long-Term Vision Statement:
  Goals: 
 Our goal at MyDay is to create a world where people have direct and immediate access to their health through technology, eliminating the need for a doctor to do checkups and instead the doctor clear and powerful data that would be standardized across the healthcare landscape
 
-Idea Origination:
+## Idea Origination:
 We came up with this idea in class as we noticed that people with different brands of smart watches had different features when looking at their health. The data itself would be similar but how it was interpreted would be different across different manufactures.
 
-Purpose/Values/Mission:
+## Purpose/Values/Mission:
 MyDay’s mission is to make health management more accessible, proactive, and efficient. The company values privacy, inclusivity, and ethical responsibility in the design of its AI algorithms, ensuring that health data is handled securely while delivering equitable insights across diverse user demographics.
 
 
-Key Questions:
+## Key Questions:
 1. How can MyDay leverage technology to make healthcare more personalized and accessible?
 2. What steps can MyDay take to protect users’ health data while still offering personalized insights?
 
 
-C - Strategy and Ethical Impacts AND Ethical Safegaurds
+## C - Strategy and Ethical Impacts AND Ethical Safegaurds
 * OKR 1:
 
 * OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
@@ -26,7 +26,7 @@ C - Strategy and Ethical Impacts AND Ethical Safegaurds
 * OKR 4: Achieve 95% satisfaction rate in accessibility features for disabled patients within 18 months after launch.
 
 
-C.1 : OKRs: key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer.
+## C.1 : OKRs: key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer.
 
 C.2: 
 * OKR 1: 
@@ -39,7 +39,7 @@ C.2:
 
 Metrics: how to measure success metrics/measurables on EACH of your OKRs for your company.[ Read here about OKRs and Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html) -- note Later in Item 4 you will describe experiments you will create to measure the success of your OKRs. It is important to have metrics for each OKR as this helps to functionalize and define what you mean by your OKR and can also help you develop your ideas for C.3 and C.4 below. Your metrics must be explicit. For example, you can NOT say just "customer acceptance". What does this mean? How will you measure this? A better metric would be "customer acceptance measured as the average score from a customer satisfaction survey (range 0% to 100%).
 
-C.3: 
+## C.3: 
 * OKR 1: 
 
 * OKR 2: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
