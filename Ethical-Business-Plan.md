@@ -16,7 +16,9 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 2. What steps can MyDay take to protect users’ health data while still offering personalized insights?
 
 
-## C - Strategy and Ethical Impacts AND Ethical Safegaurds
+### C - Strategy and Ethical Impacts AND Ethical Safegaurds
+
+## C.1 : OKRs
 * OKR 1:
 
 * OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
@@ -24,11 +26,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 * OKR 3: Achieve a 75% user retention rate within the first 12 months
 
 * OKR 4: Achieve 95% satisfaction rate in accessibility features for disabled patients within 18 months after launch.
-
-
-## C.1 : OKRs: key milestones/checkpoints described by OKRs ([read here about OKRS w/ Examples](http://borg.csueastbay.edu/~grewe/CS230/Mat/Lectures/Entrepreneur/Entrepreneur.html)) as it relates to the tech product/service your company will offer.
-
-C.2 Metrics: 
+##C.2 Metrics: 
 * OKR 1: 
 
 * OKR 2: Success will be measured by evaluating the health predictions’ accuracy compared to user-reported outcomes and healthcare providers’ feedback.
