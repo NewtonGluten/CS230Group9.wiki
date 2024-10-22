@@ -19,7 +19,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 # C - Strategy and Ethical Impacts AND Ethical Safegaurds
 
 ## C.1 : OKRs
-* OKR 1:
+* OKR 1: Achieve 95% user satisfaction regarding data privacy and security
 
 * OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
 
@@ -27,7 +27,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 
 * OKR 4: Achieve 95% satisfaction rate in accessibility features for disabled patients within 18 months after launch.
 ## C.2 Metrics: 
-* OKR 1: 
+* OKR 1: User surveys in regards to security and privacy will be collected as well as third party audits every few months to ensure that data is protected and secure
 
 * OKR 2: Success will be measured by evaluating the health predictions’ accuracy compared to user-reported outcomes and healthcare providers’ feedback.
 
@@ -36,7 +36,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 * OKR 4: Success will be measured through a feedback survey across several demographics regarding usage and satisfaction.
 
 ## C.3 Ethical Inpact(s)/Issue(s): 
-* OKR 1: 
+* OKR 1: Data breach risks: There are concerns with personal information being potentially released in the event of a breach of data. This could have dire consequences for customers and doctors alike. Users are trusting our platform to keep them safe and secure with their data
 
 * OKR 2: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
 
@@ -45,7 +45,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 * OKR 4: Exclusion of Patients with Disabilities: If MyDay were to have a poor implementation or lack of accessibility features, some demographics or individuals may experience discrimination/exclusion due to unequal access/experience.
 
 ## C.4 Ethical Safeguards: 
-* OKR 1: 
+* OKR 1: Data breach security: Implementing differential privacy in MyDay databases which will make any data breach to be much less effective. Also introducing mandatory security audits on regular intervals will help prevent an attack from happening in the first place
 
 * OKR 2: Bias Mitigation: MyDay will implement a policy to ensure the dataset used to train the AI is diverse and represents various age groups, genders, and ethnicities. The goal is to include a minimum of 1,000 samples from each demographic
 
