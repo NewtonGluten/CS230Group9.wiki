@@ -1,4 +1,4 @@
-A - Company Name: MyDay
+## A - Company Name: MyDay****
 
 B -Long-Term Vision Statement:
  Goals: 
