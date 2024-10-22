@@ -2,10 +2,10 @@
 MyDay
 # B -Long-Term Vision Statement:
 ## Goals: 
-Our goal at MyDay is to create a world where people have direct and immediate access to their health through technology, eliminating the need for a doctor to do checkups and instead the doctor clear and powerful data that would be standardized across the healthcare landscape
+The goal at MyDay is to revolutionize health management by providing individuals with direct, real-time monitoring of their vital signs through Samsung wearable devices and smartphones. The platform empowers users with personalized health advice, medication reminders, and alerts for abnormal readings. MyDay is committed to collaborating with Samsung to ensure seamless integration of data from wearable devices, offering users and healthcare providers accurate, real-time health information. This partnership enhances decision-making and chronic condition management through innovative technology, while maintaining the highest standards of data privacy, ethical safeguards, and bias mitigation. Through these efforts, MyDay aims to transform healthcare and provide users with reliable, data-driven solutions for proactive health management.
 
 ## Idea Origination:
-We came up with this idea in class as we noticed that people with different brands of smart watches had different features when looking at their health. The data itself would be similar but how it was interpreted would be different across different manufactures.
+The idea for MyDay came about during class discussions, where it was observed that users with different brands of smartwatches experienced inconsistencies in health tracking features. While the underlying data, such as heart rate and blood pressure, was similar across devices, the interpretation and presentation of this data varied significantly between manufacturers. MyDay aims to address this issue by creating a unified platform that standardizes health data across various devices, providing consistent, accurate, and easily interpretable advice, regardless of the brand of wearable technology used.
 
 ## Purpose/Values/Mission:
 MyDay’s mission is to make health management more accessible, proactive, and efficient. The company values privacy, inclusivity, and ethical responsibility in the design of its AI algorithms, ensuring that health data is handled securely while delivering equitable insights across diverse user demographics.
