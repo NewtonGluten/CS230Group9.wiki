@@ -1,6 +1,6 @@
 # A - Company Name
 MyDay
-# B -Long-Term Vision Statement:
+# B - Long-Term Vision Statement:
 ## Goals: 
 The goal at MyDay is to revolutionize health management by providing individuals with direct, real-time monitoring of their vital signs through Samsung wearable devices and smartphones. The platform empowers users with personalized health advice, medication reminders, and alerts for abnormal readings. MyDay is committed to collaborating with Samsung to ensure seamless integration of data from wearable devices, offering users and healthcare providers accurate, real-time health information. This partnership enhances decision-making and chronic condition management through innovative technology, while maintaining the highest standards of data privacy, ethical safeguards, and bias mitigation. Through these efforts, MyDay aims to transform healthcare and provide users with reliable, data-driven solutions for proactive health management.
 
