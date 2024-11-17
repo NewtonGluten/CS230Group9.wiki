@@ -12,7 +12,7 @@ User empowerment remains a key value, encouraging individuals to take charge of 
 
 
 
-## B - Motivation: 
+## B - Motivation
 
 The opportunity to transform health management through advanced technology serves as a driving force for MyDay. The platform’s mission revolves around enabling individuals to lead healthier and more informed lives, supported by reliable, personalized tools.
 
@@ -21,6 +21,6 @@ Challenges such as the potential misuse of sensitive health data and AI biases a
 The desired company culture is centered on continuous learning, transparency, and collaboration. Every individual involved is inspired to contribute to a meaningful mission, creating an environment where ethical innovation thrives.
 
 
-## C - Summary: 
+## C - Summary
 
 Integrity. Inclusivity. Forward-thinking health solutions
