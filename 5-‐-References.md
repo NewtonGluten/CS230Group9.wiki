@@ -1,4 +1,5 @@
 References:
+
 [1]National Federation of the Blind (NFB) vs. HRB Digital LLC and HRB Tax Group, Inc. 2014. Accessed: Oct. 15, 2024. [Online]. Available: https://archive.ada.gov/hrb-cd.htm
 
 ‌[2]“How to Meet WCAG (Quickref Reference),” W3.org, 2024. https://www.w3.org/WAI/WCAG22/quickref/?versions=2.1&showtechniques=133%2C131 (accessed Oct. 16, 2024).
