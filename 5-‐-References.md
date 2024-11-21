@@ -22,4 +22,6 @@ References:
 
 [11] Snow, J. 2018. Amazon’s Face Recognition Falsely Matched 28 Members of Congress With Mugshots. ACLU. Retrieved from[ https://www.aclu.org/news/privacy-technology/amazons-face-recognition-falsely-matched-28](https://www.aclu.org/news/privacy-technology/amazons-face-recognition-falsely-matched-28).
 
-[12]  [2] Liu, WeiKang et al. “A Survey on Differential Privacy for Medical Data Analysis.” Annals of data science, 1-15. 10 Jun. 2023, doi:10.1007/s40745-023-00475-3 Available at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10257172/
+[12] Liu, WeiKang et al. “A Survey on Differential Privacy for Medical Data Analysis.” Annals of data science, 1-15. 10 Jun. 2023, doi:10.1007/s40745-023-00475-3 Available at: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10257172/
+
+[13] Anthem, Inc. Data Breach Litigation, Case No. 15-MD-02617-LHK (Cir 2017) Available at : https://www.cand.uscourts.gov/filelibrary/3111/Mot_Prelim_Approval_Doc_869.pdf
