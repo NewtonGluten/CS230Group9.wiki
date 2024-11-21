@@ -21,7 +21,10 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 ## C.1 : OKRs
 * OKR 1: Achieve 95% user satisfaction regarding data privacy and security
 
-* OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
+OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
+
+Achieving 90% accuracy in health trend predictions by the end of the first year requires developing a reliable machine learning model trained on a diverse dataset. The dataset must include individuals of various ages, genders, ethnicities, and health conditions to ensure the algorithm performs accurately across different groups. Collaboration with healthcare professionals and researchers is essential to refine the system and validate its predictions against medical standards. Regular updates based on user feedback and data from Samsung devices will enhance prediction reliability. Rigorous testing and quality control will ensure the system meets the accuracy goal while adhering to ethical guidelines
+
 
 * OKR 3: Achieve a 75% user retention rate within the first 12 months
 
@@ -33,7 +36,8 @@ MyDay will achieve a 95% satisfaction rate in accessibility features for patient
 ## C.2 Metrics: 
 * OKR 1: User surveys in regards to security and privacy will be collected as well as third party audits every few months to ensure that data is protected and secure
 
-* OKR 2: Success will be measured by evaluating the health predictions’ accuracy compared to user-reported outcomes and healthcare providers’ feedback.
+* OKR 2: Success will be measured by checking how well the system's health predictions match up with user-reported outcomes and feedback from healthcare providers. Surveys and app-based questionnaires will be used to gather user input on how accurate the predictions are in their daily lives. Healthcare providers, who can access shared user data, will give important feedback to confirm the system’s reliability from a clinical perspective. Success will also be reviewed across different groups, like varying ages, genders, ethnicities, and health conditions, to make sure the system works well for everyone. This process will help pinpoint areas to improve and make sure the predictions are reliable and fair.
+
 
 * OKR 3: The success will be measured by tracking the number of users who continue to actively use the app after the first year. The percentage will be calculated based on the total number of users at the start versus those who remain active 12 months later. Surveys and user activity metrics will be analyzed to understand why users stay or leave.
 
