@@ -26,7 +26,11 @@ OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first 
 Achieving 90% accuracy in health trend predictions by the end of the first year requires developing a reliable machine learning model trained on a diverse dataset. The dataset must include individuals of various ages, genders, ethnicities, and health conditions to ensure the algorithm performs accurately across different groups. Collaboration with healthcare professionals and researchers is essential to refine the system and validate its predictions against medical standards. Regular updates based on user feedback and data from Samsung devices will enhance prediction reliability. Rigorous testing and quality control will ensure the system meets the accuracy goal while adhering to ethical guidelines
 
 
-* OKR 3: Achieve a 75% user retention rate within the first 12 months
+OKR 3: Achieve a 75% user retention rate within the first 12 months.
+
+HealthGuard AI aims to achieve a 75% user retention rate by delivering consistent value through real-time health monitoring and actionable feedback, such as alerts for abnormal readings, which create immediate benefits and emotional connections with users. Personalized reminders encourage routine engagement, fostering habit formation and making the app an integral part of users' daily wellness routines.
+
+The app prioritizes accessibility by adhering to WCAG 2.1 standards and offering multilingual support, ensuring inclusivity for diverse users. Trust is built through stringent data privacy measures, including GDPR and HIPAA compliance, and transparent consent processes. Continuous improvement, driven by user feedback, collaborations with healthcare professionals, and system optimizations, ensures the platform evolves to meet user needs. These strategies combine to position HealthGuard AI as a trusted, daily health companion, supporting its retention goal.
 
 OKR 4: Achieve 95% satisfaction rate in accessibility features for disabled patients within 18 months after launch.
 
