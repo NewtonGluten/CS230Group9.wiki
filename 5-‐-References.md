@@ -19,3 +19,5 @@ References:
 [9] Tait, A. (2018). Fitness app Strava breached US security – it’s time to consider the dangers of data. New Statesman. Available at: https://www.newstatesman.com/ (Accessed: 19 November 2024).
 
 [10] Brown University. (2021). Privacy Data Ethics of Wearable Digital Health Technology. Center for Digital Health, Brown University. Available at: https://cdh.brown.edu/ (Accessed: 19 November 2024).
+
+[11] Snow, J. 2018. Amazon’s Face Recognition Falsely Matched 28 Members of Congress With Mugshots. ACLU. Retrieved from[ https://www.aclu.org/news/privacy-technology/amazons-face-recognition-falsely-matched-28](https://www.aclu.org/news/privacy-technology/amazons-face-recognition-falsely-matched-28).
