@@ -64,6 +64,16 @@ MyDay will achieve a 95% satisfaction rate in accessibility features for patient
 
 * OKR 3: Over-reliance on AI and Data Privacy: A high retention rate may indicate users are overly dependent on AI for health decisions, potentially neglecting professional medical advice. This increases the risk of AI misinterpretation in critical situations. Additionally, prolonged data collection raises the risk of privacy breaches, which could expose sensitive health information and cause significant harm.
 
+
+| Stakeholder           | Financial | Privacy | Conflicting Interest | Violation of Rights |
+|------------------------|-----------|---------|-----------------------|---------------------|
+| Users                 | Low       | High    | Low                   | Mid                 |
+| Healthcare Providers  | Low       | Low     | Low                   | None                |
+| AI Developers         | Mid       | Low     | Low                   | None                |
+| Governments/Regulators| None      | None    | Mid                   | None                |
+| Customer Support Teams| None      | Mid     | Low                   | None                |
+
+
 OKR 4: Exclusion of Patients with Disabilities: If MyDay were to have a poor implementation or lack of accessibility features, some demographics or individuals may experience discrimination/exclusion due to unequal access/experience.
 
 | Stakeholders  | Financial Risk | Privacy Risk  | Conflict Interest Risk |
