@@ -45,7 +45,7 @@ MyDay will achieve a 95% satisfaction rate in accessibility features for patient
 
 * OKR 3: The success will be measured by tracking the number of users who continue to actively use the app after the first year. The percentage will be calculated based on the total number of users at the start versus those who remain active 12 months later. Surveys and user activity metrics will be analyzed to understand why users stay or leave.
 
-* OKR 4: Success will be measured through a feedback survey across several demographics regarding usage and satisfaction.
+* OKR 4: Success will be measured through a feedback survey across several demographics regarding usage and satisfaction. Feedback survey will consist of questions and user input regarding accessibility features within MyDay. Users will be asked about overall satisfaction, ease of use, navigation, customization, implementation, and effectiveness with each aspect being rated from very dissatisfied to very satisfied. Users will also be given an option to elaborate more on accessibility such as what has caused difficulty, where improvements can be made, and their experience overall. User surveys will be reviewed and compiled, where we will be able to determine where exactly regarding accessibility needs to be improved as well as revised.
 
 ## C.3 Ethical Inpact(s)/Issue(s): 
 * OKR 1: Data breach risks: There are concerns with personal information being potentially released in the event of a breach of data. This could have dire consequences for customers and doctors alike. Users are trusting the MyDay platform to keep them safe and secure with their data
