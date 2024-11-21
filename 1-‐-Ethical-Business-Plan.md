@@ -19,7 +19,9 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 # C - Strategy and Ethical Impacts AND Ethical Safegaurds
 
 ## C.1 : OKRs
-* OKR 1: Achieve 95% user satisfaction regarding data privacy and security
+OKR 1: Achieve 95% user satisfaction regarding data privacy and security
+
+
 
 OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
 
