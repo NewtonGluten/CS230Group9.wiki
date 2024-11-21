@@ -60,6 +60,15 @@ MyDay will achieve a 95% satisfaction rate in accessibility features for patient
 | Third Party Data Processors  | Mid  | High  | High  | Mid
 | Samsung        | Mid     | High        | Mid            | High
 
+Users: Users face a high privacy risk, as sensitive health data collected from Samsung wearables could be exposed or misused in a breach. The financial risk is lower but can increase in cases of identity theft or fraud. Violations of users' rights are significant if personal health information is mishandled without consent.
+
+Healthcare Providers: Moderate privacy and conflicting interest risks exist for healthcare providers, as they may receive inaccurate data or recommendations that conflict with clinical guidelines, resulting in potential harm to patient care.
+
+MyDay: MyDay carries significant financial and privacy risks due to the possibility of data breaches and lawsuits. If the AI system is biased, it could create conflicts of interest, as the company may prioritize business growth over user privacy and data integrity, further exposing itself to legal liabilities.
+
+Third Party Data Processors: Third-party data processors, responsible for managing and securing user data on behalf of MyDay, face high privacy risks if they fail to implement adequate security measures, resulting in data breaches. Financial risks are moderate, as they may be subject to penalties or litigation if they fail to protect data. Conflicting interest risks are high, as third-party processors may prioritize efficiency and cost-saving over comprehensive security practices. Violations of rights are moderate, as poor data protection could indirectly result in users’ rights being violated.
+
+Samsung: As the supplier of the devices that gather health data, Samsung faces substantial privacy and financial risks if their devices are implicated in a data breach. Conflicting interest risks are moderate, as they must balance their business relationship with MyDay and ensure that user data is handled responsibly. If violations occur, Samsung may also face lawsuits and a loss of consumer trust, like other cases involving breaches of personal data.
 
 
 * OKR 3: Over-reliance on AI and Data Privacy: A high retention rate may indicate users are overly dependent on AI for health decisions, potentially neglecting professional medical advice. This increases the risk of AI misinterpretation in critical situations. Additionally, prolonged data collection raises the risk of privacy breaches, which could expose sensitive health information and cause significant harm.
