@@ -21,7 +21,7 @@ MyDay’s mission is to make health management more accessible, proactive, and e
 ## C.1 : OKRs
 OKR 1: Achieve 95% user satisfaction regarding data privacy and security
 
-
+The app will ensure that the user data is secure and user privacy is preserved. Because the app will have personal sensitive health data, it is imperative that the app data be encrypted at all stages of customer data going from app to server. The app data will be encrypted using asymmetric encryption so that it is end to end encrypted. Also any website portals that are incorporated such as a doctor viewing the personal information will be using ssh to connect to our server. If these steps are not followed correctly it could lead to personal health and doctor information being leaked onto the internet. This is why constant security audits will be enforced on every facet of our app. In order to reach the 95% user satisfaction regarding data privacy and security, numerous surveys will be given to users to poll how they feel about these issues.
 
 OKR 2: Achieve 90% accuracy in health trend predictions by the end of the first year, ensuring reliable monitoring of heart rate, blood pressure, and oxygen levels
 
