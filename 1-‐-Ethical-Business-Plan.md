@@ -48,6 +48,16 @@ MyDay will achieve a 95% satisfaction rate in accessibility features for patient
 
 * OKR 2: Bias in Health Recommendations: If the AI system used by MyDay is trained on a non-representative dataset, certain demographics could receive inaccurate or less effective health insights.
 
+| Stakeholders  | Financial Risk | Privacy Risk  | Conflict Interest Risk | Violation of Rights
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Users  | Low  | High  | Low  | High
+| Healthcare Providers  | Low | Mid  | Mid  | Mid
+| MyDay | Mid | High  | Mid  | High
+| Third Party Data Processors  | Mid  | High  | High  | Mid
+| Samsung        | Mid     | High        | Mid            | High
+
+
+
 * OKR 3: Over-reliance on AI and Data Privacy: A high retention rate may indicate users are overly dependent on AI for health decisions, potentially neglecting professional medical advice. This increases the risk of AI misinterpretation in critical situations. Additionally, prolonged data collection raises the risk of privacy breaches, which could expose sensitive health information and cause significant harm.
 
 OKR 4: Exclusion of Patients with Disabilities: If MyDay were to have a poor implementation or lack of accessibility features, some demographics or individuals may experience discrimination/exclusion due to unequal access/experience.
