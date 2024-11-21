@@ -15,3 +15,7 @@ References:
 [7] Professor Seungwon Shin’s NSS Lab wins a total of 7 awards in the 2023 Cybersecurity Paper Competition sponsored by the National Intelligence Service (2024) KAIST 전기 및 전자공학부. Available at: https://ee.kaist.ac.kr/en/research-achieve/professor-seungwon-shins-nss-lab-wins-a-total-of-7-awards-in-the-2023-cybersecurity-paper-competition-sponsored-by-the-national-intelligence-service/?form=MG0AV3 (Accessed: 19 November 2024). 
 
 [8] Shin, Seungwon (2024) KAIST 전기 및 전자공학부. Available at: https://ee.kaist.ac.kr/en/professor/12963/ (Accessed: 19 November 2024). 
+
+[9] Tait, A. (2018). Fitness app Strava breached US security – it’s time to consider the dangers of data. New Statesman. Available at: https://www.newstatesman.com/ (Accessed: 19 November 2024).
+
+[10] Brown University. (2021). Privacy Data Ethics of Wearable Digital Health Technology. Center for Digital Health, Brown University. Available at: https://cdh.brown.edu/ (Accessed: 19 November 2024).
