@@ -133,9 +133,6 @@ OKR 1: Data breach security: Implementing differential privacy in MyDay database
 
 OKR 2: Bias Mitigation: MyDay’s data scientists and AI engineers, along with academic researchers who specialize in algorithmic fairness and bias, will handle the collection and improvement of diverse datasets for training the AI. Samsung’s data analytics team will help by making sure the information collected from wearable devices includes a wide range of people, covering different ages, genders, races, incomes, and health conditions. Healthcare professionals will also be involved to ensure the data matches real-world medical standards and provides accurate health insights. Ethical oversight committees will keep an eye on the process to make sure everything follows privacy laws like GDPR and HIPAA. The datasets will be reviewed and updated regularly to ensure fairness and accuracy as more users join the platform.
 
-Real-World Reference: Amazon’s Rekognition AI Bias (2019) case, where their facial recognition software demonstrated significant bias against women and people of color, underscores the importance of training AI on diverse datasets to prevent discrimination [11].
-
-
 
 OKR 3: Safeguards for AI Reliance and Data Privacy: MyDay will prompt users to consult healthcare professionals for serious health concerns, emphasizing that AI is a supplementary tool. To protect user data, MyDay will implement encryption, secure cloud storage, and regular audits to ensure GDPR and HIPAA compliance, while allowing users full control over their data.
 
