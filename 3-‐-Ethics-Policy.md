@@ -3,7 +3,7 @@
 * Privacy: We are committed to protecting the personal information and data of our users. We collect information from our users regarding data, security and perform audits every few months to further ensure data is protected.
 * Equality: MyDay will be trained in providing all users equal treatment with no bias regarding different backgrounds. Our AI model will be trained to represent a variety of different age groups, genders, and ethnicities.
 * Safety: The health and safety of our users are one of our top priorities. MyDay will be trained in prompting users to consulting with professionals regarding serious health issues and putting an emphasis on the health and safety of our users with accurate, informative information given by professionals on managing health issues or conditions.
-* Accessible: Ensuring MyDay is accessible to everyone is one of our goals. We make sure every user are considered and are given equal treatment by performing accessibility audits every 4 to 6 months along with providing surveys to our users.
+* Accessibility: Ensuring MyDay is accessible to everyone is one of our goals. We make sure every user are considered and are given equal treatment by performing accessibility audits every 4 to 6 months along with providing surveys to our users.
 
 ## B - Board 
 
