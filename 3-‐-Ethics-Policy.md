@@ -1,4 +1,3 @@
-minimum 500 words
 
 ## A - Core Items 
 * Privacy: We are committed to protecting the personal information and data of our users. We collect information from our users regarding data, security and perform audits every few months to further ensure data is protected.
